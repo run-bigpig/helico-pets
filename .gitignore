@@ -1,0 +1,7 @@
+/bin/
+/pet-release/
+__pycache__/
+.pytest_cache/
+testdata/
+*_test.py
+*.log
