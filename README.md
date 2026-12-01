@@ -7,3 +7,7 @@
 - [中文创作指南](docs/branding/pets/creating-your-pet.md) · [English creation guide](docs/branding/pets/creating-your-pet.en.md)
 - [袖蝶模型与图集](docs/branding/pets/README.md)
 - [资源包格式](docs/branding/pets/resource-packs.md)
+
+## 发布资源包
+
+将图集和 `manifest.json` 置于 `pets/<宠物 ID>/`，提交后推送与清单匹配的 `<宠物 ID>-vX.Y.Z` 标签。GitHub Actions 会生成并发布 ZIP、预览和 `SHA256SUMS`，再更新公开目录。手动运行工作流可以验证打包。
