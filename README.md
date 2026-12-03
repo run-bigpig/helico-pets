@@ -4,7 +4,6 @@
 
 | 宠物 | 角色 | 资源 |
 | --- | --- | --- |
-| **袖蝶 · 琥珀** · Helico · Amber | 黑橙蝶翼、奶白蕾丝裙和琥珀眼 | [图集](pets/helico-amber) · [下载](https://github.com/run-bigpig/helico-pets/releases/tag/helico-amber-v3.0.1) |
 | **绀羽** · Indigo | 深蓝卷发、蓝白蝶瓣礼裙和蓝宝石眼 | [图集](pets/helico-indigo) · [下载](https://github.com/run-bigpig/helico-pets/releases/tag/helico-indigo-v1.0.0) |
 
 [公开目录](catalog-v2.json) · [图集说明](docs/branding/pets/README.md) · [中文创作指南](docs/branding/pets/creating-your-pet.md) · [English creation guide](docs/branding/pets/creating-your-pet.en.md)
