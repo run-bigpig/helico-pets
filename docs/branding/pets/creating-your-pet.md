@@ -31,7 +31,7 @@
 
 ## 2. 配准头部、眼睛和步态
 
-解压「袖蝶 · 青翎」资源包，以其中 `manifest.json` 的 `rig` 为参考。替换图集后，按新图片重新测量配准坐标。[青翎资源包](https://github.com/run-bigpig/helico-pets/releases/tag/helico-jade-v1.0.0)
+解压「绀羽」资源包，以其中 `manifest.json` 的 `rig` 为参考。替换图集后，按新图片重新测量配准坐标。[绀羽资源包](https://github.com/run-bigpig/helico-pets/releases/tag/helico-indigo-v1.0.0)
 
 配准坐标以 **256 × 256 单格**为基准，原点在左上，x 向右、y 向下；512px 的打字图也使用这一坐标基准。
 

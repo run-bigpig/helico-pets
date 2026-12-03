@@ -31,7 +31,7 @@ The optional typing pose requires both `typing.webp` and `typing-base.webp` (512
 
 ## 2. Register the head, eyes, and walk
 
-Extract the Helico Jade pack and use the `rig` in its `manifest.json` as a starting point. Measure and register the new artwork after replacing the sprites. [Helico Jade pack](https://github.com/run-bigpig/helico-pets/releases/tag/helico-jade-v1.0.0)
+Extract the Indigo pack and use the `rig` in its `manifest.json` as a starting point. Measure and register the new artwork after replacing the sprites. [Indigo pack](https://github.com/run-bigpig/helico-pets/releases/tag/helico-indigo-v1.0.0)
 
 Registration uses **256 × 256 cell coordinates**, with the origin at the top left, x increasing rightward, and y downward. The 512px typing images use the same coordinate basis.
 

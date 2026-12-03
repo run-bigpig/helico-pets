@@ -41,7 +41,7 @@ Format 1 的动作和网格与现有引擎相同。资源包通过 JSON 提供�
 
 ## 资源仓库与开发
 
-「袖蝶 · 青翎」使用本工程的 Blender 渲染脚本生成图集和 manifest，再打包成 ZIP、预览及 `catalog-v2.json`。在同一组图集上重复打包，ZIP 文件顺序、时间及摘要一致。发布后用新的版本号交付内容变更。[生成命令](README.md)
+「袖蝶 · 琥珀」和「绀羽」的图集及配准清单位于 `pets/`。同一组图集重复打包时，ZIP 的文件顺序、时间及摘要一致。图集变更时使用新的版本号发布。[图集说明](README.md)
 
 已有 WebP 图集和 `manifest.json` 时，可直接用 `package_pet.py` 打包。脚本重算摘要，从站姿生成预览，并支持指定 GitHub 发布仓库。[创作指南](creating-your-pet.md) · [公开打包脚本](https://github.com/run-bigpig/helico-pets/blob/main/build/pet-art/package_pet.py)
 
@@ -49,4 +49,4 @@ Format 1 的动作和网格与现有引擎相同。资源包通过 JSON 提供�
 
 独立游乐场默认不连接 core，仅展示内置宠物；提供原有 `?port=&token=` 参数时连接轻量客户端模式，可检查完整的资源包流程。正常桌面开发版继续从 preload 获取 core 地址。
 
-发布时先上传附件并验证摘要，再更新 `run-bigpig/helico-pets` 的 main 分支根目录。更新目录时合并其他有效条目。[公开目录](https://github.com/run-bigpig/helico-pets/blob/main/catalog-v2.json) · [青翎附件](https://github.com/run-bigpig/helico-pets/releases/tag/helico-jade-v1.0.0)
+发布时先上传附件并验证摘要，再更新 `run-bigpig/helico-pets` 的 main 分支根目录。更新目录时合并其他有效条目。[公开目录](https://github.com/run-bigpig/helico-pets/blob/main/catalog-v2.json) · [绀羽附件](https://github.com/run-bigpig/helico-pets/releases/tag/helico-indigo-v1.0.0)

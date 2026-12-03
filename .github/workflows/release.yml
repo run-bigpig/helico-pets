@@ -8,7 +8,7 @@ on:
       tag:
         description: 'Pet tag to build without publishing'
         type: string
-        default: helico-jade-v1.0.0
+        default: helico-indigo-v1.0.0
 
 permissions:
   contents: read
